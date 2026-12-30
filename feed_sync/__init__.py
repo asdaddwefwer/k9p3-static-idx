@@ -1,0 +1,1 @@
+"""Scheduled static index builder."""
